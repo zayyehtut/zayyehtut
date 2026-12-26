@@ -8,8 +8,6 @@ Right now that means making good books readable in Burmese, and building the age
 
 **[pyan-so (ပြန်ဆို)](https://github.com/zayyehtut/pyan-so)** — an open-source, Burmese-only book translation and publishing studio for AI coding agents. It aims at retelling a book in a Burmese voice, not word-for-word translation, with editorial calibration, QA checks, lossless EPUB handling and print-grade typography. · *Python · Antigravity · Claude Code · Cursor · Codex* · [1-click installer](https://zayyehtut.github.io/pyan-so/)
 
-**[sar-oak-sin (စာအုပ်စင်)](https://github.com/zayyehtut/sar-oak-sin)** — a personal English-to-Burmese reading library. Upload an EPUB or PDF, get natural Burmese chapters with a locked glossary, kept diagrams, and offline reading on your phone. · *TypeScript · Gemini* · [live app](https://sar-oak-sin.vercel.app)
-
 ## Agent plugins
 
 **[dsh-github-panel](https://github.com/zayyehtut/dsh-github-panel)** — a GitHub panel for DeepSeek Harness: repo dashboard, profile checklist and safe metadata actions, using the `gh` CLI you're already signed in with. · *JavaScript*
@@ -17,6 +15,8 @@ Right now that means making good books readable in Burmese, and building the age
 **[dsh-secret-ask](https://github.com/zayyehtut/dsh-secret-ask)** — lets an agent ask for an API key through a masked card, so the secret never enters the chat or the model's context. · *JavaScript*
 
 ## Earlier work
+
+**[sar-oak-sin (စာအုပ်စင်)](https://github.com/zayyehtut/sar-oak-sin)** — my first take on reading books in Burmese: a web reader with Gemini translation and a locked glossary. pyan-so grew out of it and replaces it. · *TypeScript · Gemini*
 
 **[shadcn-import-helper](https://github.com/zayyehtut/shadcn-import-helper)** — a VS Code extension that adds shadcn/ui components without leaving the editor. · *TypeScript*
 
