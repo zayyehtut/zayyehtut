@@ -2,29 +2,29 @@
 
 I build small tools, mostly because I want them to exist.
 
-It usually starts with an annoyance — splitting costs with one person, installing a UI component without leaving the editor, reading job posts that all sound the same. I make a version, use it for a month, and if it still earns its place it stays up. That's the filter.
-
-Some of what's here stuck. Some is the record of an idea that didn't survive a month of use. I keep both — deleting takes more effort than leaving it be.
+Right now that means making good books readable in Burmese, and building the agent tooling around it. I make a version, use it for a while, and if it still earns its place it stays up. That's the filter.
 
 ## What I'm working on
 
-**[HalfOrFull](https://github.com/zayyehtut/HalfOrFull)** — an expense ledger for two people who share costs. Log spending as half or full. It syncs when there's signal, and you settle up when the balance drifts. I use it, which is the only reason it keeps moving. The part I keep coming back to is offline edits merging without either person noticing. · *Expo · React Native · Supabase*
+**[pyan-so (ပြန်ဆို)](https://github.com/zayyehtut/pyan-so)** — an open-source, Burmese-only book translation and publishing studio for AI coding agents. It aims at retelling a book in a Burmese voice, not word-for-word translation, with editorial calibration, QA checks, lossless EPUB handling and print-grade typography. · *Python · Antigravity · Claude Code · Cursor · Codex* · [1-click installer](https://zayyehtut.github.io/pyan-so/)
 
-A few other small tools are in progress, mostly things that started as scripts and needed a window.
+**[sar-oak-sin (စာအုပ်စင်)](https://github.com/zayyehtut/sar-oak-sin)** — a personal English-to-Burmese reading library. Upload an EPUB or PDF, get natural Burmese chapters with a locked glossary, kept diagrams, and offline reading on your phone. · *TypeScript · Gemini* · [live app](https://sar-oak-sin.vercel.app)
 
-## Things I've shipped
+## Agent plugins
+
+**[dsh-github-panel](https://github.com/zayyehtut/dsh-github-panel)** — a GitHub panel for DeepSeek Harness: repo dashboard, profile checklist and safe metadata actions, using the `gh` CLI you're already signed in with. · *JavaScript*
+
+**[dsh-secret-ask](https://github.com/zayyehtut/dsh-secret-ask)** — lets an agent ask for an API key through a masked card, so the secret never enters the chat or the model's context. · *JavaScript*
+
+## Earlier work
 
 **[shadcn-import-helper](https://github.com/zayyehtut/shadcn-import-helper)** — a VS Code extension that adds shadcn/ui components without leaving the editor. · *TypeScript*
 
-**[job-hunter](https://github.com/zayyehtut/job-hunter)** — a browser extension that reads job posts, pulls out the useful parts, and keeps track of applications. · *Plasmo · TypeScript · Gemini*
-
-**[Fetch-Predict](https://github.com/zayyehtut/Fetch-Predict)** — an AI pet-health forecast: photo in, breed read and lifetime cost estimate out. Started as a demo and stayed around. · *React · Gemini*
-
-**[crop-vision](https://github.com/zayyehtut/crop-vision)** — a Flutter app that recognizes weeds and plant disease from a photo. Kept from an older capstone. · *Flutter · Firebase · Groq*
+**[HalfOrFull](https://github.com/zayyehtut/HalfOrFull)** — an offline-first expense ledger for two people who share costs. · *Expo · React Native · Supabase*
 
 ## Toolbox
 
-TypeScript · React · Next.js · Expo / React Native · Java / Spring Boot · Python · Dart / Flutter · Supabase · Firebase · SQLite · GitHub Actions
+TypeScript · Python · React · Next.js · Gemini · Supabase · Vercel · Expo / React Native · GitHub Actions
 
 ## Elsewhere
 
